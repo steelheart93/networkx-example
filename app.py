@@ -2,6 +2,8 @@ import networkx as nx
 import matplotlib.pyplot as plt
 
 
+import utils.transport
+import utils.session
 # https://networkx.org/documentation/stable/reference/classes/generated/networkx.DiGraph.add_edge.html?highlight=add_edge#networkx.DiGraph.add_edge
 # Note: The nodes u and v will be automatically added if they are not already in the graph.
 def agregar_arista(G, u, v, w=1, di=True):
